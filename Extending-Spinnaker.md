@@ -6,3 +6,6 @@ Excerpt From: Emily Burns, Asher Feldman, Rob Fletcher, Tomas Lin, Justin Reynol
 
 # Resources
 * https://www.spinnaker.io/guides/developer/crd-extensions/
+* https://www.spinnaker.io/guides/developer/new-stage/
+* https://www.spinnaker.io/guides/operator/custom-webhook-stages/
+* https://www.spinnaker.io/guides/operator/custom-job-stages/
